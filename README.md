@@ -92,6 +92,7 @@ Change siding, roof, paint, windows, doors and lighting on a photo of your house
 - [CreateLevel](https://www.createlevel.com/use/garden-design) ★ 4.2 - Garden, [patio](https://www.createlevel.com/patio-design-ai) and [pool](https://www.createlevel.com/pool-design-ai) design from a photo of your yard.
 - [DecorAI](https://decorai.io/) ★ 4.1 - Garden and backyard redesign alongside interiors.
 - [Neighborbrite](https://neighborbrite.com/) ★ 4.0 - AI garden and front-yard ideas focused on planting.
+- [Klarviz](https://klarviz.app/) ★ 4.0 - Photo-based renovation preview for rooms, kitchens, and garden or outdoor spaces — upload a photo of your existing space and preview a redesigned version.
 
 ---
 
